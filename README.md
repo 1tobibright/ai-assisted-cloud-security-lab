@@ -32,6 +32,17 @@ flowchart LR
 
 - [Microsoft Azure security fundamentals](https://learn.microsoft.com/azure/security/fundamentals/)
 
+## Implementation focus
+
+- Simulated storage, identity, and network misconfigurations in a controlled Azure lab.
+- Built automation scripts to collect configuration and log data for AI-assisted review.
+- Used prompt-based analysis to summarize alerts and flag anomalous access patterns for review.
+- Prioritized findings based on risk to streamline incident triage.
+
 ## Repository scope
 
 This is a case study rather than a runnable lab. Original configuration, logs, automation scripts and implementation artifacts are not included. No real tenant data or credentials are shared.
+
+---
+
+[View my professional portfolio](https://tobi-bright-portfolio.twiggylamb1024.chatgpt.site/#work) · [GitHub profile](https://github.com/1tobibright)
