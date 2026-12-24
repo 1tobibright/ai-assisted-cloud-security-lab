@@ -3,6 +3,8 @@
 **Oluwatobi “Tobi” Bright-Awonuga**  
 Independent project · June–August 2026
 
+**Evidence:** Independent lab case study with a conceptual workflow. Original configuration, log data, and scripts are not included.
+
 ## Overview
 
 I designed an Azure-based security lab to explore simulated cloud misconfigurations across storage, identity and network resources. The project focused on using AI-assisted analysis to support security operations and incident triage.
